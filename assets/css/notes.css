@@ -564,3 +564,52 @@
 .notes-feature + .notes-feature {
   margin-top: 28px;
 }
+
+/* Blog: tablo ve birden çok ilgili yazı */
+.note-table-wrap {
+  margin: 26px 0 30px;
+  overflow-x: auto;
+}
+
+.note-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96rem;
+}
+
+.note-table th,
+.note-table td {
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.55;
+}
+
+.note-table thead th {
+  color: var(--white);
+  background: var(--navy-900);
+  font-weight: 700;
+}
+
+.note-table tbody th {
+  color: var(--navy-950);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.note-table tbody td {
+  color: #344052;
+}
+
+.note-table tbody tr:nth-child(even) {
+  background: var(--mist);
+}
+
+.note-related a {
+  display: block;
+}
+
+.note-related a + a {
+  margin-top: 14px;
+}
