@@ -1767,8 +1767,8 @@ p {
   .logo,
   .site-header.is-scrolled .logo {
     width: auto;
-    height: 52px;
-    max-width: 170px;
+    height: 62px;
+    max-width: 190px;
   }
 
   .nav-links {
@@ -2121,8 +2121,8 @@ p {
   .logo,
   .site-header.is-scrolled .logo {
     width: auto;
-    height: 50px;
-    max-width: 155px;
+    height: 62px;
+    max-width: 190px;
   }
 
   .hero-actions,
