@@ -1,8 +1,8 @@
 .crm-page {
   --crm-navy: #0f1b2d;
   --crm-navy-2: #16283f;
-  --crm-gold: #c9a45c;
-  --crm-gold-soft: #f7efdd;
+  --crm-accent: #0956ae;
+  --crm-accent-soft: #e6f2ff;
   --crm-green: #08795f;
   --crm-green-soft: #e8f7f0;
   --crm-ink: #141f2e;
@@ -25,8 +25,8 @@
   padding-block: clamp(64px, 8vw, 104px);
   position: relative;
   background:
-    radial-gradient(circle at 88% 18%, rgba(201, 164, 92, 0.14), transparent 28%),
-    linear-gradient(135deg, #fff 0%, #f8fafc 64%, #f7efdd 100%);
+    radial-gradient(circle at 88% 18%, rgba(49, 133, 228, 0.14), transparent 28%),
+    linear-gradient(135deg, #fff 0%, #f8fafc 64%, #e6f2ff 100%);
   overflow: hidden;
 }
 
@@ -86,7 +86,7 @@
 }
 
 .crm-page .crm-brand__name b {
-  color: #c8a24b;
+  color: #69baff;
   font-weight: 450;
 }
 
@@ -111,7 +111,7 @@
 
 .crm-page .crm-eyebrow {
   margin-bottom: 13px;
-  color: #987227;
+  color: #0956ae;
   font-size: 0.74rem;
   font-weight: 850;
   letter-spacing: 0.14em;
@@ -130,7 +130,7 @@
 }
 
 .crm-page .crm-hero h1 span {
-  color: #a77c2d;
+  color: #0956ae;
 }
 
 .crm-page .crm-lead {
@@ -165,13 +165,13 @@
   transform: translateY(-2px);
 }
 
-.crm-page .crm-button--gold {
-  color: #1c1400;
-  background: var(--crm-gold);
+.crm-page .crm-button--accent {
+  color: #ffffff;
+  background: var(--crm-accent);
 }
 
-.crm-page .crm-button--gold:hover {
-  background: #d8b56d;
+.crm-page .crm-button--accent:hover {
+  background: #073e85;
 }
 
 .crm-page .crm-button--outline {
@@ -262,7 +262,7 @@
 }
 
 .crm-page .crm-dashboard__heading span {
-  color: var(--crm-gold);
+  color: var(--accent-pale);
   font-weight: 850;
   letter-spacing: 0.14em;
 }
@@ -340,8 +340,8 @@
   width: 32px;
   height: 32px;
   flex: 0 0 auto;
-  color: #987227;
-  background: var(--crm-gold-soft);
+  color: #0956ae;
+  background: var(--crm-accent-soft);
   border-radius: 9px;
   display: grid;
   place-items: center;
@@ -412,7 +412,7 @@
   width: 40px;
   height: 40px;
   margin-bottom: 18px;
-  color: var(--crm-gold);
+  color: var(--accent-pale);
   background: var(--crm-navy);
   border-radius: 10px;
   display: grid;
@@ -491,8 +491,8 @@
   width: 32px;
   height: 32px;
   margin-bottom: 15px;
-  color: #1c1400;
-  background: var(--crm-gold);
+  color: #ffffff;
+  background: var(--crm-accent);
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -525,8 +525,8 @@
   margin-bottom: 16px;
   padding: 5px 10px;
   display: inline-flex;
-  color: #987227;
-  background: var(--crm-gold-soft);
+  color: #0956ae;
+  background: var(--crm-accent-soft);
   border-radius: 20px;
   font-size: 0.66rem;
   font-weight: 850;
@@ -537,7 +537,7 @@
   padding-block: clamp(82px, 10vw, 132px);
   color: #fff;
   background:
-    radial-gradient(circle at 50% 110%, rgba(201, 164, 92, 0.22), transparent 40%),
+    radial-gradient(circle at 50% 110%, rgba(49, 133, 228, 0.22), transparent 40%),
     var(--crm-navy-2);
 }
 
@@ -547,7 +547,7 @@
 }
 
 .crm-page .crm-cta .crm-eyebrow {
-  color: #e1c27f;
+  color: #89caff;
 }
 
 .crm-page .crm-cta h2 {

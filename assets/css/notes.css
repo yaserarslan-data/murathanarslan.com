@@ -8,7 +8,7 @@
   padding-block: clamp(88px, 11vw, 138px);
   color: var(--white);
   background:
-    radial-gradient(circle at 82% 18%, rgba(180, 135, 63, 0.23), transparent 28%),
+    radial-gradient(circle at 82% 18%, rgba(49, 133, 228, 0.23), transparent 28%),
     linear-gradient(132deg, var(--navy-950), var(--navy-800));
 }
 
@@ -40,7 +40,7 @@
 }
 
 .notes-breadcrumb a {
-  color: var(--gold-pale);
+  color: var(--accent-pale);
 }
 
 .notes-breadcrumb a:hover {
@@ -49,7 +49,7 @@
 
 .notes-eyebrow {
   margin-bottom: 15px;
-  color: #e1bd7d;
+  color: #89caff;
   font-size: 0.76rem;
   font-weight: 800;
   letter-spacing: 0.16em;
@@ -158,8 +158,8 @@
 }
 
 .notes-feature__link:hover {
-  color: var(--gold-dark);
-  border-color: var(--gold);
+  color: var(--accent-dark);
+  border-color: var(--accent);
 }
 
 .notes-feature__link:hover span {
@@ -171,7 +171,7 @@
   overflow: hidden;
   padding-block: clamp(76px, 9vw, 118px);
   background:
-    radial-gradient(circle at 86% 18%, rgba(180, 135, 63, 0.14), transparent 27%),
+    radial-gradient(circle at 86% 18%, rgba(49, 133, 228, 0.14), transparent 27%),
     linear-gradient(125deg, var(--paper), #edf1f3);
 }
 
@@ -288,7 +288,7 @@
   position: absolute;
   top: 1.12em;
   left: 2px;
-  background: var(--gold);
+  background: var(--accent);
   border-radius: 50%;
 }
 
@@ -297,7 +297,7 @@
   padding: clamp(30px, 5vw, 50px);
   color: var(--white);
   background: var(--navy-900);
-  border-left: 5px solid var(--gold);
+  border-left: 5px solid var(--accent);
   border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
 }
 
@@ -312,7 +312,7 @@
 .note-principles {
   margin-block: 32px;
   padding: 28px;
-  background: var(--cream);
+  background: var(--mist);
   border: 1px solid rgba(15, 41, 70, 0.09);
   border-radius: var(--radius-sm);
   display: grid;

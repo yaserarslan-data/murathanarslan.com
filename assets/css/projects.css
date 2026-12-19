@@ -22,7 +22,7 @@
   bottom: -270px;
   width: 520px;
   aspect-ratio: 1;
-  border: 1px solid rgba(234, 217, 185, 0.18);
+  border: 1px solid rgba(197, 228, 255, 0.18);
   border-radius: 50%;
 }
 
@@ -43,12 +43,12 @@
 }
 
 .projects-page .projects-breadcrumb a:hover {
-  color: var(--gold-pale);
+  color: var(--accent-pale);
 }
 
 .projects-page .projects-eyebrow {
   margin-bottom: 16px;
-  color: var(--gold-pale);
+  color: var(--accent-pale);
   font-size: 0.72rem;
   font-weight: 850;
   letter-spacing: 0.15em;
@@ -150,7 +150,7 @@
 
 .projects-page .project-showcase-card__location {
   margin-bottom: 12px;
-  color: var(--gold-pale);
+  color: var(--accent-pale);
   font-size: 0.7rem;
   font-weight: 850;
   letter-spacing: 0.12em;
@@ -193,7 +193,7 @@
   min-height: 48px;
   padding: 11px 17px;
   color: var(--navy-950);
-  background: var(--gold-pale);
+  background: var(--accent-pale);
   border-radius: var(--radius-sm);
   display: inline-flex;
   align-items: center;
@@ -247,7 +247,7 @@
 
 .projects-page .project-detail-hero__location {
   margin-bottom: 20px;
-  color: var(--gold-pale);
+  color: var(--accent-pale);
   font-size: 0.82rem;
   font-weight: 850;
   letter-spacing: 0.12em;
@@ -265,9 +265,9 @@
   width: fit-content;
   margin-bottom: 18px;
   padding: 7px 11px;
-  color: var(--gold-pale);
+  color: var(--accent-pale);
   background: rgba(7, 26, 45, 0.5);
-  border: 1px solid rgba(234, 217, 185, 0.32);
+  border: 1px solid rgba(197, 228, 255, 0.32);
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 800;
@@ -321,8 +321,8 @@
   padding-block: clamp(74px, 9vw, 112px);
 }
 
-.projects-page .project-section--cream {
-  background: var(--cream);
+.projects-page .project-section--mist {
+  background: var(--mist);
 }
 
 .projects-page .project-section--navy {
@@ -392,7 +392,7 @@
   width: 8px;
   height: 8px;
   flex: 0 0 auto;
-  background: var(--gold);
+  background: var(--accent);
   border-radius: 50%;
 }
 
@@ -472,7 +472,7 @@
 .projects-page .project-plan-wide img {
   width: 100%;
   height: auto;
-  background: #ebe9e4;
+  background: #e5edf7;
   border-radius: 12px;
 }
 
@@ -518,7 +518,7 @@
 
 .projects-page .project-area-list li {
   padding: 15px;
-  background: var(--cream);
+  background: var(--mist);
   border-radius: var(--radius-sm);
   display: grid;
 }
@@ -562,8 +562,8 @@
   margin-top: 30px;
   padding: 22px 24px;
   color: var(--muted);
-  background: rgba(180, 135, 63, 0.08);
-  border-left: 3px solid var(--gold);
+  background: rgba(49, 133, 228, 0.08);
+  border-left: 3px solid var(--accent);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   font-size: 0.84rem;
 }
@@ -598,7 +598,7 @@
 }
 
 .projects-page .project-payment strong {
-  color: var(--gold-pale);
+  color: var(--accent-pale);
   font-family: ui-serif, Georgia, Cambria, serif;
   font-size: clamp(2.2rem, 4vw, 3.7rem);
   font-weight: 500;
@@ -654,7 +654,7 @@
 
 .projects-page .project-contact__actions a:hover {
   color: var(--navy-950);
-  background: var(--gold-pale);
+  background: var(--accent-pale);
 }
 
 @media (max-width: 960px) {
