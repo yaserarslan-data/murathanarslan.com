@@ -2451,6 +2451,18 @@ p {
   margin-top: 34px;
 }
 
+.inline-link {
+  color: var(--accent-dark);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.inline-link:hover {
+  color: var(--navy-900);
+}
+
 .related-expertise {
   padding-block: clamp(66px, 8vw, 92px);
   color: var(--white);
