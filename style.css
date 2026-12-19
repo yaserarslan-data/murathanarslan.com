@@ -224,6 +224,7 @@ p {
 }
 
 .logo {
+  transform: scale(1.12);
   width: auto;
   height: 64px;
   max-width: 220px;
