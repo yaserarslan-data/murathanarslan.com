@@ -614,3 +614,75 @@
 .note-related a + a {
   margin-top: 14px;
 }
+
+/* Blog kategorileri */
+.notes-cats {
+  margin: calc(clamp(38px, 6vw, 66px) * -0.45) 0 clamp(30px, 5vw, 48px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.notes-cats a {
+  padding: 10px 18px;
+  color: var(--navy-900);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.notes-cats a:hover {
+  color: var(--accent-dark);
+  border-color: var(--accent);
+}
+
+.notes-cats a[aria-current="page"] {
+  color: var(--white);
+  background: var(--navy-900);
+  border-color: var(--navy-900);
+}
+
+.notes-feature__cats a {
+  color: inherit;
+}
+
+.notes-feature__cats a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.note-article-aside p:not(.eyebrow) {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.note-article-aside .note-cats {
+  margin-top: 14px;
+}
+
+.note-cats a {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.note-cats a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.note-hero .notes-breadcrumb {
+  color: var(--muted);
+}
+
+.note-hero .notes-breadcrumb a {
+  color: var(--accent-dark);
+}
+
+.note-hero .notes-breadcrumb a:hover {
+  color: var(--navy-950);
+}
