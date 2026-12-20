@@ -238,6 +238,7 @@
 
 .note-article {
   max-width: 760px;
+  min-width: 0;
 }
 
 .note-article > p,
